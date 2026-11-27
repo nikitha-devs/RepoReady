@@ -1,0 +1,200 @@
+
+/* ===== Base layout ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #1e293b;
+    line-height: 1.6;
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+/* ===== Headings ===== */
+
+.heading {
+    color: #172554;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+h2 {
+    color: #1e293b;
+    font-size: 24px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 19px;
+}
+
+/* ===== Description ===== */
+
+body > p {
+    color: #475569;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+/* ===== Controls ===== */
+
+#selectFolderBtn,
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#selectFolderBtn:hover,
+button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+input,
+select {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ===== Folder name ===== */
+
+.folder-label {
+    cursor: pointer;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.folder-label:hover {
+    text-decoration: underline;
+}
+
+/* ===== Project structure ===== */
+
+#projectStructure,
+#folderName {
+    color: #334155;
+}
+
+ul {
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+li details {
+    padding: 3px 0;
+}
+
+li summary {
+    cursor: pointer;
+    font-weight: 500;
+}
+
+li summary:hover {
+    color: #2563eb;
+}
+
+/* ===== Audit report ===== */
+
+#auditResults {
+    margin-top: 24px;
+}
+
+#auditResults section {
+    margin: 16px 0;
+    padding: 20px 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid;
+    background-color: white;
+}
+
+#auditResults section:nth-of-type(1) {
+    background-color: #fff7f6;
+    border-left-color: #dc2626;
+}
+
+#auditResults section:nth-of-type(2) {
+    background-color: #fffbeb;
+    border-left-color: #d97706;
+}
+
+#auditResults section:nth-of-type(3) {
+    background-color: #f0fdf4;
+    border-left-color: #16a34a;
+}
+
+#auditResults h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #1e293b;
+}
+
+#auditResults li {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+#auditResults small {
+    display: block;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #d1d5db;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ===== Responsive layout ===== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+
+    input,
+    select,
+    #selectFolderBtn {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    #auditResults section {
+        padding: 16px;
+    }
+}

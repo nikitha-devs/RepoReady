@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>REPO READY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="heading">RepoReady</h1>
+    <p>
+    Help developers identify problems in their project repositories before sharing them with recruiters, clients, or other developers.
+    </p>
+    <button id="selectFolderBtn">Select Project Folder</button>
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search files by name..."
+    >
+    <select id="fileTypeFilter">
+    <option value="all">All Files</option>
+    <option value=".js">JavaScript (.js)</option>
+    <option value=".html">HTML (.html)</option>
+    <option value=".css">CSS (.css)</option>
+    <option value=".py">Python (.py)</option>
+
+    </select>
+    <select id="sortBy">
+    <option value="name-asc">Name (A–Z)</option>
+    <option value="name-desc">Name (Z–A)</option>
+    <option value="folders-first">Folders First</option>
+    </select>
+
+    <p id="folderName"></p>
+    <section id="folderTree">
+        <h2>Project Structure</h2>
+        <p id="errorMessage" role="alert" hidden></p>
+        <p id="noResults" hidden>No matching files found.</p>
+
+
+        <ul id="fileList"></ul>
+    </section>
+    <section id="auditSection">
+
+    <h2>Project Audit</h2>
+
+    <button id="runAuditBtn" disabled>
+        Run Project Audit
+    </button>
+
+    <div id="auditResults"></div>
+
+    </section>
+    <script src="script.js"></script>
+    </body>
+</html>    

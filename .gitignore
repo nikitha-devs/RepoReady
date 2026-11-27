@@ -1,0 +1,14 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated files
+node_modules/
+.venv/
+__pycache__/
+dist/
+build/
+
+# Temporary audit test folder
+test-folder/
